@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoCompare | Car Mileage Comparison</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🚗 AutoCompare</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#compare">Compare Cars</a>
+            <a href="#cars">Explore Cars</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">SMARTER CAR BUYING STARTS HERE</p>
+            <h1>Find the Best Mileage Car for You</h1>
+            <p>Compare cars based on mileage, price, fuel type and engine capacity.</p>
+            <a href="#compare" class="hero-btn">Compare Cars</a>
+        </div>
+    </section>
+
+    <section class="comparison" id="compare">
+        <h2>Compare Your Cars</h2>
+        <p class="section-description">
+            Select two cars and compare their specifications.
+        </p>
+
+        <div class="compare-box">
+            <div class="car-select">
+                <h3>First Car</h3>
+                <label for="car1">Select Car</label>
+                <select id="car1">
+                    <option value="">Loading cars...</option>
+                </select>
+            </div>
+
+            <div class="vs">VS</div>
+
+            <div class="car-select">
+                <h3>Second Car</h3>
+                <label for="car2">Select Car</label>
+                <select id="car2">
+                    <option value="">Loading cars...</option>
+                </select>
+            </div>
+        </div>
+
+        <button id="compareBtn">Compare Now</button>
+        <p id="status" role="status"></p>
+
+        <div id="results"></div>
+
+        <div class="chart-container">
+            <h2>City Mileage Comparison</h2>
+            <canvas id="cityChart"></canvas>
+
+            <h2>Highway Mileage Comparison</h2>
+            <canvas id="highwayChart"></canvas>
+
+            <h2>Car Price Comparison</h2>
+            <canvas id="priceChart"></canvas>
+        </div>
+    </section>
+
+    <section class="explore" id="cars">
+        <h2>Explore Available Cars</h2>
+        <p class="section-description">
+            Browse and filter cars available in our database.
+        </p>
+
+        <div class="filter-bar">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search by brand or model..."
+                aria-label="Search cars"
+            >
+
+            <select id="brandFilter" aria-label="Filter by brand">
+                <option value="All">All Brands</option>
+            </select>
+
+            <select id="fuelFilter" aria-label="Filter by fuel type">
+                <option value="All">All Fuel Types</option>
+                <option value="Petrol">Petrol</option>
+                <option value="Diesel">Diesel</option>
+                <option value="Electric">Electric</option>
+                <option value="Hybrid">Hybrid</option>
+            </select>
+        </div>
+
+        <p id="carCount" class="car-count"></p>
+
+        <div id="carList" class="car-list">
+            Loading cars...
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 AutoCompare | Car Mileage Comparison System</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

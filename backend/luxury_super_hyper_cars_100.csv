@@ -1,0 +1,101 @@
+Brand,Model,Year,Fuel,Transmission,Engine,City Mileage/Range,Highway Mileage/Range,Price,Horsepower,Top Speed,0-100 km/h,Category
+BMW,M2,2024,Petrol,Automatic,2993 CC,10.0 km/l,13.0 km/l,₹1.03 Crore,460,250 km/h,4.1 sec,Performance
+BMW,M3 Competition,2024,Petrol,Automatic,2993 CC,9.0 km/l,12.0 km/l,₹1.48 Crore,510,290 km/h,3.9 sec,Performance
+BMW,M4 Competition,2024,Petrol,Automatic,2993 CC,9.0 km/l,12.0 km/l,₹1.53 Crore,510,290 km/h,3.9 sec,Performance
+BMW,M5,2024,Hybrid,Automatic,4395 CC,8.0 km/l,11.0 km/l,₹2.00 Crore,717,305 km/h,3.5 sec,Performance
+BMW,XM,2024,Hybrid,Automatic,4395 CC,9.0 km/l,12.0 km/l,₹2.60 Crore,653,270 km/h,4.3 sec,Luxury Performance
+Audi,RS3,2024,Petrol,Automatic,2480 CC,9.0 km/l,12.0 km/l,₹70 Lakh,401,290 km/h,3.8 sec,Performance
+Audi,RS5 Sportback,2024,Petrol,Automatic,2894 CC,8.0 km/l,11.0 km/l,₹1.13 Crore,444,250 km/h,3.9 sec,Performance
+Audi,RS6 Avant,2024,Petrol,Automatic,3996 CC,7.0 km/l,10.0 km/l,₹2.20 Crore,621,305 km/h,3.4 sec,Performance
+Audi,RS7 Sportback,2024,Petrol,Automatic,3996 CC,7.0 km/l,10.0 km/l,₹2.50 Crore,621,305 km/h,3.4 sec,Performance
+Audi,R8 V10 Performance,2024,Petrol,Automatic,5204 CC,6.0 km/l,9.0 km/l,₹3.00 Crore,620,331 km/h,3.1 sec,Supercar
+Mercedes-Benz,AMG A45 S,2024,Petrol,Automatic,1991 CC,9.0 km/l,12.0 km/l,₹1.00 Crore,421,270 km/h,3.9 sec,Performance
+Mercedes-Benz,AMG C63 S E Performance,2024,Hybrid,Automatic,1991 CC,8.0 km/l,11.0 km/l,₹2.00 Crore,671,280 km/h,3.4 sec,Performance
+Mercedes-Benz,AMG GT 63 S E Performance,2024,Hybrid,Automatic,3982 CC,7.0 km/l,10.0 km/l,₹3.50 Crore,843,316 km/h,2.9 sec,Supercar
+Mercedes-Benz,AMG GT Coupe,2024,Petrol,Automatic,3982 CC,7.0 km/l,10.0 km/l,₹3.00 Crore,577,295 km/h,3.2 sec,Supercar
+Mercedes-Benz,AMG SL 63,2024,Petrol,Automatic,3982 CC,7.0 km/l,10.0 km/l,₹2.60 Crore,585,315 km/h,3.6 sec,Luxury Performance
+Porsche,718 Cayman GT4 RS,2024,Petrol,Automatic,3996 CC,7.0 km/l,10.0 km/l,₹2.54 Crore,500,315 km/h,3.4 sec,Supercar
+Porsche,911 Carrera GTS,2024,Hybrid,Automatic,3591 CC,8.0 km/l,11.0 km/l,₹2.75 Crore,541,312 km/h,3.0 sec,Supercar
+Porsche,911 Turbo S,2024,Petrol,Automatic,3745 CC,7.0 km/l,10.0 km/l,₹3.35 Crore,650,330 km/h,2.7 sec,Supercar
+Porsche,911 GT3 RS,2024,Petrol,Automatic,3996 CC,6.0 km/l,9.0 km/l,₹3.51 Crore,525,296 km/h,3.2 sec,Supercar
+Porsche,Taycan Turbo GT,2024,Electric,Automatic,Electric Motor,N/A,555 km range,₹2.75 Crore,1092,305 km/h,2.2 sec,Performance
+Ferrari,296 GTB,2024,Hybrid,Automatic,2992 CC,8.0 km/l,11.0 km/l,₹5.40 Crore,830,330 km/h,2.9 sec,Supercar
+Ferrari,SF90 Stradale,2024,Hybrid,Automatic,3990 CC,7.0 km/l,10.0 km/l,₹7.50 Crore,1000,340 km/h,2.5 sec,Supercar
+Ferrari,812 GTS,2024,Petrol,Automatic,6496 CC,5.0 km/l,8.0 km/l,₹5.75 Crore,800,340 km/h,2.9 sec,Supercar
+Ferrari,Roma,2024,Petrol,Automatic,3855 CC,7.0 km/l,10.0 km/l,₹3.76 Crore,620,320 km/h,3.4 sec,Supercar
+Ferrari,Purosangue,2024,Petrol,Automatic,6496 CC,5.0 km/l,8.0 km/l,₹10.50 Crore,725,310 km/h,3.3 sec,Luxury Performance
+Lamborghini,Huracan Tecnica,2024,Petrol,Automatic,5204 CC,6.0 km/l,9.0 km/l,₹4.04 Crore,640,325 km/h,3.2 sec,Supercar
+Lamborghini,Huracan STO,2024,Petrol,Automatic,5204 CC,6.0 km/l,9.0 km/l,₹4.99 Crore,640,310 km/h,3.0 sec,Supercar
+Lamborghini,Revuelto,2024,Hybrid,Automatic,6498 CC,6.0 km/l,9.0 km/l,₹8.89 Crore,1015,350 km/h,2.5 sec,Supercar
+Lamborghini,Urus Performante,2024,Petrol,Automatic,3996 CC,7.0 km/l,10.0 km/l,₹4.22 Crore,666,306 km/h,3.3 sec,Luxury Performance
+McLaren,Artura,2024,Hybrid,Automatic,2993 CC,8.0 km/l,11.0 km/l,₹5.10 Crore,700,330 km/h,3.0 sec,Supercar
+McLaren,750S,2024,Petrol,Automatic,3994 CC,7.0 km/l,10.0 km/l,₹5.91 Crore,750,332 km/h,2.8 sec,Supercar
+McLaren,765LT,2024,Petrol,Automatic,3994 CC,6.0 km/l,9.0 km/l,₹6.00 Crore,765,330 km/h,2.8 sec,Supercar
+McLaren,GTS,2024,Petrol,Automatic,3994 CC,7.0 km/l,10.0 km/l,₹4.00 Crore,635,326 km/h,3.2 sec,Supercar
+Bentley,Continental GT Speed,2024,Petrol,Automatic,5950 CC,6.0 km/l,9.0 km/l,₹5.23 Crore,659,335 km/h,3.2 sec,Luxury Performance
+Bentley,Flying Spur Speed,2024,Petrol,Automatic,5950 CC,6.0 km/l,9.0 km/l,₹5.50 Crore,635,333 km/h,3.8 sec,Luxury
+Bentley,Bentayga Speed,2024,Petrol,Automatic,3996 CC,7.0 km/l,10.0 km/l,₹6.00 Crore,550,290 km/h,4.5 sec,Luxury
+Rolls-Royce,Phantom,2024,Petrol,Automatic,6749 CC,5.0 km/l,8.0 km/l,₹10.50 Crore,563,250 km/h,5.3 sec,Luxury
+Rolls-Royce,Ghost,2024,Petrol,Automatic,6749 CC,6.0 km/l,9.0 km/l,₹8.95 Crore,571,250 km/h,4.8 sec,Luxury
+Rolls-Royce,Cullinan,2024,Petrol,Automatic,6749 CC,5.0 km/l,8.0 km/l,₹10.50 Crore,600,250 km/h,4.9 sec,Luxury
+Rolls-Royce,Spectre,2024,Electric,Automatic,Electric Motor,N/A,530 km range,₹9.00 Crore,584,250 km/h,4.5 sec,Luxury Electric
+Aston Martin,Vantage,2024,Petrol,Automatic,3982 CC,7.0 km/l,10.0 km/l,₹3.99 Crore,665,325 km/h,3.5 sec,Supercar
+Aston Martin,DB12,2024,Petrol,Automatic,3982 CC,7.0 km/l,10.0 km/l,₹4.59 Crore,680,325 km/h,3.6 sec,Supercar
+Aston Martin,DBX707,2024,Petrol,Automatic,3982 CC,7.0 km/l,10.0 km/l,₹5.00 Crore,707,310 km/h,3.3 sec,Luxury Performance
+Maserati,MC20,2024,Petrol,Automatic,3000 CC,7.0 km/l,10.0 km/l,₹3.65 Crore,630,325 km/h,2.9 sec,Supercar
+Maserati,GranTurismo Trofeo,2024,Petrol,Automatic,3000 CC,7.0 km/l,10.0 km/l,₹2.72 Crore,550,320 km/h,3.5 sec,Luxury Performance
+Lotus,Emira V6,2024,Petrol,Manual,3456 CC,8.0 km/l,11.0 km/l,₹1.80 Crore,400,290 km/h,4.3 sec,Sports Car
+Lotus,Evija,2024,Electric,Automatic,Electric Motor,N/A,400 km range,₹20 Crore,2011,350 km/h,3.0 sec,Hypercar
+Bugatti,Chiron Super Sport,2024,Petrol,Automatic,7993 CC,4.0 km/l,6.0 km/l,₹30 Crore,1600,440 km/h,2.4 sec,Hypercar
+Bugatti,Mistral,2024,Petrol,Automatic,7993 CC,4.0 km/l,6.0 km/l,₹40 Crore,1600,420 km/h,2.5 sec,Hypercar
+Bugatti,Tourbillon,2024,Hybrid,Automatic,8300 CC,N/A,N/A,₹35 Crore,1800,445 km/h,2.0 sec,Hypercar
+Koenigsegg,Jesko,2024,Petrol,Automatic,5065 CC,4.0 km/l,6.0 km/l,₹30 Crore,1600,500+ km/h,2.5 sec,Hypercar
+Koenigsegg,Gemera,2024,Hybrid,Automatic,5065 CC,N/A,N/A,₹25 Crore,2300,400 km/h,1.9 sec,Hypercar
+Koenigsegg,Regera,2024,Hybrid,Automatic,5065 CC,N/A,N/A,₹22 Crore,1500,410 km/h,2.8 sec,Hypercar
+Pagani,Huayra Roadster BC,2024,Petrol,Automatic,5980 CC,4.0 km/l,6.0 km/l,₹30 Crore,800,370 km/h,3.0 sec,Hypercar
+Pagani,Utopia,2024,Petrol,Manual,5980 CC,4.0 km/l,6.0 km/l,₹25 Crore,864,350 km/h,2.8 sec,Hypercar
+Rimac,Nevera,2024,Electric,Automatic,Electric Motor,N/A,490 km range,₹18 Crore,1914,412 km/h,1.8 sec,Hypercar
+Hennessey,Venom F5,2024,Petrol,Automatic,6600 CC,4.0 km/l,6.0 km/l,₹25 Crore,1817,500+ km/h,2.6 sec,Hypercar
+SSC,Tuatara,2024,Petrol,Automatic,5900 CC,4.0 km/l,6.0 km/l,₹18 Crore,1750,475 km/h,2.5 sec,Hypercar
+Pininfarina,Battista,2024,Electric,Automatic,Electric Motor,N/A,476 km range,₹20 Crore,1900,350 km/h,1.9 sec,Hypercar
+Gordon Murray Automotive,T.50,2024,Petrol,Manual,3994 CC,5.0 km/l,8.0 km/l,₹25 Crore,663,364 km/h,2.8 sec,Hypercar
+Gordon Murray Automotive,T.33,2024,Petrol,Manual,3994 CC,5.0 km/l,8.0 km/l,₹15 Crore,615,330 km/h,3.0 sec,Hypercar
+Ford,GT,2024,Petrol,Automatic,3497 CC,7.0 km/l,10.0 km/l,₹4.00 Crore,660,348 km/h,3.0 sec,Supercar
+Chevrolet,Corvette Z06,2024,Petrol,Automatic,5454 CC,6.0 km/l,9.0 km/l,₹1.80 Crore,670,315 km/h,2.6 sec,Supercar
+Chevrolet,Corvette E-Ray,2024,Hybrid,Automatic,6162 CC,7.0 km/l,10.0 km/l,₹1.50 Crore,655,295 km/h,2.5 sec,Supercar
+Nissan,GT-R Nismo,2024,Petrol,Automatic,3799 CC,6.0 km/l,9.0 km/l,₹2.50 Crore,600,315 km/h,2.6 sec,Supercar
+Acura,NSX Type S,2024,Hybrid,Automatic,3493 CC,8.0 km/l,11.0 km/l,₹2.00 Crore,600,307 km/h,2.9 sec,Supercar
+Lexus,LC 500,2024,Petrol,Automatic,4969 CC,7.0 km/l,10.0 km/l,₹2.50 Crore,471,270 km/h,4.7 sec,Luxury Performance
+Jaguar,F-Type R,2024,Petrol,Automatic,5000 CC,6.0 km/l,9.0 km/l,₹1.56 Crore,575,300 km/h,3.7 sec,Performance
+Alpine,A110 R,2024,Petrol,Automatic,1798 CC,10.0 km/l,13.0 km/l,₹1.30 Crore,300,285 km/h,3.9 sec,Sports Car
+Cadillac,CT5-V Blackwing,2024,Petrol,Manual,6162 CC,6.0 km/l,9.0 km/l,₹1.20 Crore,668,330 km/h,3.6 sec,Performance
+Dodge,Challenger SRT Demon 170,2024,Petrol,Automatic,6166 CC,5.0 km/l,8.0 km/l,₹1.50 Crore,1025,340 km/h,1.7 sec,Performance
+Mercedes-Benz,AMG One,2024,Hybrid,Automatic,1595 CC,N/A,N/A,₹25 Crore,1063,352 km/h,2.9 sec,Hypercar
+Mercedes-Benz,AMG S 63 E Performance,2024,Hybrid,Automatic,3982 CC,7.0 km/l,10.0 km/l,₹3.00 Crore,802,290 km/h,3.3 sec,Luxury Performance
+Porsche,Panamera Turbo E-Hybrid,2024,Hybrid,Automatic,3996 CC,8.0 km/l,11.0 km/l,₹2.00 Crore,680,315 km/h,3.2 sec,Luxury Performance
+Audi,RS Q8 Performance,2024,Petrol,Automatic,3996 CC,7.0 km/l,10.0 km/l,₹2.50 Crore,640,305 km/h,3.6 sec,Luxury Performance
+BMW,M8 Competition,2024,Petrol,Automatic,4395 CC,7.0 km/l,10.0 km/l,₹2.44 Crore,625,305 km/h,3.2 sec,Performance
+Ferrari,Daytona SP3,2024,Petrol,Automatic,6496 CC,5.0 km/l,8.0 km/l,₹20 Crore,840,340 km/h,2.9 sec,Hypercar
+Ferrari,F80,2024,Hybrid,Automatic,2992 CC,N/A,N/A,₹30 Crore,1200,350 km/h,2.2 sec,Hypercar
+Lamborghini,Countach LPI 800-4,2024,Hybrid,Automatic,6498 CC,5.0 km/l,8.0 km/l,₹22 Crore,814,355 km/h,2.8 sec,Hypercar
+McLaren,Solus GT,2024,Petrol,Automatic,5204 CC,N/A,N/A,₹30 Crore,840,322 km/h,2.5 sec,Hypercar
+Aston Martin,Valkyrie,2024,Hybrid,Automatic,6500 CC,N/A,N/A,₹25 Crore,1160,350 km/h,2.5 sec,Hypercar
+Aston Martin,Valhalla,2024,Hybrid,Automatic,4000 CC,N/A,N/A,₹10 Crore,1079,350 km/h,2.5 sec,Hypercar
+Bentley,Batur,2024,Petrol,Automatic,5950 CC,5.0 km/l,8.0 km/l,₹18 Crore,750,336 km/h,3.4 sec,Luxury Performance
+Rolls-Royce,Dawn,2024,Petrol,Automatic,6592 CC,5.0 km/l,8.0 km/l,₹8.00 Crore,563,250 km/h,4.9 sec,Luxury
+Maserati,Grecale Trofeo,2024,Petrol,Automatic,3000 CC,7.0 km/l,10.0 km/l,₹2.30 Crore,530,285 km/h,3.8 sec,Luxury Performance
+Lexus,LFA,2024,Petrol,Automatic,4805 CC,6.0 km/l,9.0 km/l,₹10 Crore,560,325 km/h,3.7 sec,Supercar
+Zenvo,Aurora,2024,Hybrid,Automatic,6600 CC,N/A,N/A,₹30 Crore,1850,450 km/h,2.3 sec,Hypercar
+Czinger,21C,2024,Hybrid,Automatic,2882 CC,N/A,N/A,₹20 Crore,1250,452 km/h,1.9 sec,Hypercar
+Apollo,Intensa Emozione,2024,Petrol,Automatic,6262 CC,N/A,N/A,₹20 Crore,780,335 km/h,2.7 sec,Hypercar
+De Tomaso,P72,2024,Petrol,Manual,5000 CC,5.0 km/l,8.0 km/l,₹8 Crore,750,340 km/h,2.7 sec,Hypercar
+Saleen,S7,2024,Petrol,Manual,7000 CC,4.0 km/l,6.0 km/l,₹6 Crore,750,400 km/h,2.8 sec,Supercar
+W Motors,Fenyr SuperSport,2024,Petrol,Automatic,3746 CC,5.0 km/l,8.0 km/l,₹15 Crore,800,400 km/h,2.8 sec,Hypercar
+KTM,X-Bow GT-XR,2024,Petrol,Automatic,2480 CC,8.0 km/l,11.0 km/l,₹3 Crore,500,280 km/h,3.4 sec,Supercar
+Toyota,GR Supra,2024,Petrol,Automatic,2998 CC,9.0 km/l,12.0 km/l,₹1 Crore,382,250 km/h,3.9 sec,Sports Car
+Honda,Civic Type R,2024,Petrol,Manual,1996 CC,9.0 km/l,12.0 km/l,₹60 Lakh,315,272 km/h,5.4 sec,Performance
+Subaru,WRX STI,2024,Petrol,Manual,2457 CC,8.0 km/l,11.0 km/l,₹60 Lakh,271,250 km/h,5.5 sec,Performance
+Tesla,Model S Plaid,2024,Electric,Automatic,Electric Motor,N/A,637 km range,₹1.50 Crore,1020,322 km/h,2.1 sec,Performance
+BMW,M4 CSL,2024,Petrol,Automatic,2993 CC,8.0 km/l,11.0 km/l,₹2.50 Crore,550,307 km/h,3.7 sec,Performance
+Audi,RS e-tron GT,2024,Electric,Automatic,Electric Motor,N/A,488 km range,₹2.05 Crore,646,250 km/h,3.3 sec,Performance
+Porsche,Cayenne Turbo GT,2024,Petrol,Automatic,3996 CC,7.0 km/l,10.0 km/l,₹2.60 Crore,659,305 km/h,3.3 sec,Luxury Performance
