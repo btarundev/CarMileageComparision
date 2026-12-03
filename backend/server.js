@@ -132,9 +132,10 @@ app.post("/api/compare", async (req, res) => {
 // Start server
 const PORT = process.env.PORT || 5000;
 
-app.listen(PORT, () => {
+app.listen(PORT, "0.0.0.0", () => {
     console.log("--------------------------------");
     console.log("AutoCompare Node.js Server Started");
     console.log(`Server running at http://127.0.0.1:${PORT}`);
     console.log("--------------------------------");
 });
+
