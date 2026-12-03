@@ -42,8 +42,9 @@ async function loadCars() {
     try {
         status.textContent = "Loading cars...";
 
-        const response = await fetch(`${API_URL}/cars`);
-
+const response = await fetch(`${API_URL}/cars`, {
+    cache: "no-store"
+});
         if (!response.ok) {
             throw new Error("Unable to load cars.");
         }
